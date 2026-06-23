@@ -1,0 +1,6 @@
+{
+  "name": "Gestión Digital Troncoso",
+  "description": "Plataforma de gestión digital integral para la carpintería y mueblería tradicional Troncoso, cubriendo inventario, ventas, logística y administración.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

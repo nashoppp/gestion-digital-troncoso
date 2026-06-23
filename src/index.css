@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-wood-brown: #3e2723;
+  --color-inventory-gray: #e0dbd5;
+  --color-surface-variant: #f3f0ed;
+  
+  --color-natural-bg: #f7f3f0;
+  --color-natural-text: #3e2723;
+  --color-natural-primary: #8d6e63;
+  --color-natural-secondary: #f3f0ed;
+  --color-natural-accent: #a1887f;
+  --color-natural-border: #d7ccc8;
+  --color-natural-medium: #5d4037;
+  --color-natural-light: #efebe9;
+  --color-natural-dark: #3e2723;
+  
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  --font-display: "Space Grotesk", sans-serif;
+}
+
+@layer utilities {
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(6px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes scaleIn {
+    from { opacity: 0; transform: scale(0.97); }
+    to { opacity: 1; transform: scale(1); }
+  }
+  
+  .animate-fadeIn {
+    animation: fadeIn 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  }
+  .animate-scaleIn {
+    animation: scaleIn 0.35s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+  }
+  .animate-spin-slow {
+    animation: spin 3s linear infinite;
+  }
+}
+
+/* Reset default focus guides and active states conforming to custom guidelines */
+button:focus-visible, input:focus-visible, select:focus-visible {
+  outline: 2px solid var(--color-wood-brown);
+  outline-offset: 1px;
+}
+
+body {
+  background-color: #f7f3f0;
+  color: #3e2723;
+  font-family: var(--font-sans);
+}
